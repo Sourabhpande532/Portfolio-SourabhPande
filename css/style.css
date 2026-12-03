@@ -1,8 +1,4 @@
 :root {
-  /* ==========================================================================
-     Deep Dark Slate & Clean Teal/Cyan Palette (Inspired by brittanychiang.com)
-     ========================================================================== */
-  /* Canvas & Background Surfaces (Deep Dark Slate Navy) */
   --bg-canvas: #0a192f;
   --bg-surface: #112240;
   --bg-surface-elevated: #172a45;
@@ -96,7 +92,7 @@ body::before {
 }
 
 /* ==========================================================================
-   Section Headers (Clean, Left-Aligned, Grounded)
+   Section Headers 
    ========================================================================== */
 
 .section-header {
@@ -120,7 +116,7 @@ body::before {
 .section-subtitle {
   font-size: 1rem;
   color: var(--text-secondary);
-  max-width: 40rem;
+  max-width: 100%;
   margin: 0;
   line-height: 1.6;
 }
@@ -301,7 +297,7 @@ body::before {
 }
 
 /* ==========================================================================
-   Connect / Contact Section (Clean Card Grid)
+   Connect / Contact Section
    ========================================================================== */
 
 .connect-section {
@@ -505,6 +501,10 @@ body::before {
 @media (max-width: 560px) {
   .section-header {
     margin: 0 0 1.65rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.9rem;
   }
 
   .connect-section {
